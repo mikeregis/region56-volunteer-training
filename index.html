@@ -114,6 +114,32 @@ footer{background:#0d254e}
   .embedded-requirement {margin:5px 0 0!important;padding-top:4px!important;}
   .embedded-requirement .result-card-header {padding:2px 0!important;}
  }
+</style><style id="resource-list-layout">
+#guides .resource-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+#guides .resource.resource-row{display:grid;grid-template-columns:minmax(0,20fr) minmax(0,40fr) minmax(0,23fr) minmax(0,17fr);gap:0;padding:18px 0;align-items:start}
+#guides .resource-row[hidden]{display:none!important}
+#guides .resource-cell{min-width:0;padding:0 14px;overflow-wrap:anywhere;font-size:14px}
+#guides .resource-cell+.resource-cell{border-left:1px solid var(--line)}
+#guides .resource-cell h3{margin:0;font-size:17px;line-height:1.35}
+#guides .resource-cell .resource-icon{margin-bottom:8px}
+#guides .resource-cell p{margin:0 0 9px}
+#guides .resource-cell p:last-child{margin-bottom:0}
+#guides .resource-cell ul,#guides .resource-cell ol{margin:5px 0 10px;padding-left:19px}
+#guides .resource-cell .pathways{padding:10px}
+#guides .resource-link a{display:block;background:#103d89;color:white;text-decoration:none;padding:9px 10px;border-radius:7px;text-align:center;line-height:1.35;margin:0 0 8px}
+#guides .resource-link[hidden],#guides .resource-link a[hidden]{display:none!important}
+#guides .resource-link a:hover{text-decoration:underline}
+#guides .resource-list-heading{display:grid;grid-template-columns:20fr 40fr 23fr 17fr;background:#102e62;color:white;border-radius:8px;padding:10px 0;margin-bottom:10px;font-size:13px;font-weight:bold}
+#guides .resource-list-heading span{padding:0 14px}
+#guides .resource-cell-label{display:none}
+@media(max-width:750px){
+ #guides .resource-list-heading{display:none}
+ #guides .resource.resource-row{grid-template-columns:1fr;padding:15px;gap:12px}
+ #guides .resource-cell{padding:0}
+ #guides .resource-cell+.resource-cell{border-left:0;border-top:1px solid var(--line);padding-top:12px}
+ #guides .resource-cell-label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.6px;font-weight:bold;color:var(--muted);margin-bottom:5px}
+ #guides .resource-cell .resource-icon{display:none}
+}
 </style></head>
 <body><section class="r56-unified"><div><div class="eyebrow">AYSO REGION 56 · SOUTH HUNTINGTON BEACH</div><h1>Find My Training</h1><p>Answer a few quick questions to see the safety requirements, certifications, and training instructions for your role.</p></div><img alt="AYSO Huntington Beach Region 56 shield" src="https://dt5602vnjxv0c.cloudfront.net/portals/14852/images/ayso%20color%20logo%20no%20background-compressed.png"/></section><div class="r56-frame"></div><div style="max-width:1040px;margin:12px auto;padding:0 12px;font-family:Arial"><p><a href="https://ayso.bluesombrero.com/Default.aspx?tabid=855225" style="color:#103d89;font-weight:bold">← Back to Volunteer Central</a><a href="https://ayso-region56-chatbot-pilot-2026.mikeregis.chatgpt.site/" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-left:14px;padding:8px 14px;border-radius:7px;background:#b41427;color:#fff;text-decoration:none;font-weight:bold;font-size:14px;">Ask56 a Question ↗</a></p></div>
 
@@ -145,8 +171,8 @@ footer{background:#0d254e}
 <article class="action-step" id="training-status"><div class="action-step-num">B</div><div><h3>Check Your Training Status</h3><p>Sign in to the Region 56 Sports Connect website. Click on <strong>Volunteer</strong> in the left panel and review the training and screening requirements for your role.<br><br>Check which items are <strong>Verified</strong> and which are pending or expired. You only need to complete outstanding requirements; previously verified non-expiring certifications generally carry forward.</p><a href="https://docs.google.com/document/d/146aw4SXC-Ydavt5XHBu5coqYhvuA7XjK/edit" rel="noopener noreferrer" target="_blank">View Click for Detailed Instructions ↗</a></div></article>
 <article class="action-step" id="complete-training"><div class="action-step-num">C</div><div><h3>Find and Complete Your Outstanding Training</h3><p>Use the course guides below to complete the training required for your selected volunteer role. Sign in to the Region 56 Sports Connect website. Click on <strong>AYSOU</strong> in the left panel; find online courses under <strong>Training Library</strong>.<span id="inperson-step-text"> If an in-person session is applicable, find it under <strong>Training Event</strong>.</span></p><a href="#guides">See course instructions ↓</a></div></article>
 </div></section><section class="resources" id="guides"><div class="section-topline">STEP 3 · COMPLETE OUTSTANDING REQUIREMENTS</div><h2>Find and Complete Your Outstanding Training</h2>
-<div class="resource-grid">
-<article class="resource" data-guide="background"><div aria-hidden="true" class="resource-icon">✓</div><h3>Background Check (Risk Status)</h3><p>Your background check usually starts automatically when you register as an adult volunteer, so <strong>you do not need to initiate it separately</strong>.</p><p>If you receive an email from <strong>Sterling</strong> or <strong>First Advantage</strong>, follow the link in that email to complete the requested information. Processing can take up to <strong>10–15 business days</strong>.</p><p>Check your Risk Status under <strong>Sports Connect → Volunteer</strong>. Youth referees do not require a background check.</p></article><article class="resource" data-guide="fingerprint"><div aria-hidden="true" class="resource-icon">▣</div><h3>Fingerprinting (Live Scan)</h3><p>Adult volunteers who need fingerprinting should download and print the <strong>Region 56 Live Scan form</strong> and bring it to a Live Scan location.</p><ol><li>Use the location listed on the form and the charge will go directly to AYSO Region 56.</li><li>If you use another Live Scan location, make sure the provider uses the <strong>AYSO information on the form</strong> so the results are sent to AYSO.</li><li>If you pay at another location, email your receipt to <a href="mailto:treasurer@ayso56.org">treasurer@ayso56.org</a> to request reimbursement.</li></ol><p>Once completed, AYSO fingerprinting does not expire.</p><a href="https://drive.google.com/file/d/1ThLyc0PCDFZoC2eG8ArT7_jYKl4GOB-A/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Region 56 Live Scan Form ↗</a></article><article class="resource" data-guide="general"><div aria-hidden="true" class="resource-icon">⌨</div><h3>Online Safety Courses</h3><p><strong>Safety courses in AYSOU:</strong></p><ul><li>AYSO Safe Haven</li><li>Concussion Awareness (CDC HEADS UP)</li><li>Sudden Cardiac Arrest (Simon’s Heart)</li></ul><p>First register for a volunteer role in Sports Connect. Select <strong>AYSOU → Training Library → View Courses</strong>, then <strong>Enroll</strong>. To resume a course, use <strong>My Training → View</strong>.</p><a href="https://docs.google.com/document/d/1niifJOhidIhx5DhHmQEdwTSWIdQlDlye/edit?usp=sharing&amp;ouid=117946816796597493460&amp;rtpof=true&amp;sd=true" rel="noopener noreferrer" target="_blank">Click for Detailed Instructions ↗</a></article><article class="resource" data-guide="safesport"><div aria-hidden="true" class="resource-icon">🛡</div><h3>SafeSport Training</h3><p><strong>SafeSport is not an AYSOU course.</strong> Use the dedicated AYSO SafeSport enrollment link to access training through the U.S. Center for SafeSport.</p><ol><li>Open the SafeSport enrollment link below.</li><li>Create a SafeSport account or sign in to your existing account.</li><li>Complete your assigned SafeSport training or annual refresher.</li><li>Make sure your <strong>name, date of birth, and email address</strong> match your AYSO volunteer record so your completion can update automatically, generally within one day.</li></ol><p>SafeSport renews annually. The initial course takes approximately 90 minutes; the next three annual refreshers take approximately 30 minutes each, followed by the full course again.</p><a href="https://safesporttrained.org/?KeyName=tsVWe36Xa6PS3b5NzOug" target="_blank" rel="noopener noreferrer">Open SafeSport Training ↗</a></article><article class="resource" data-guide="coach"><div aria-hidden="true" class="resource-icon">⚽</div><h3>Online coach-specific training</h3>
+<div class="resource-list-heading" aria-hidden="true"><span>Training requirement</span><span>Description</span><span>Where to find it</span><span>Link / instructions</span></div><div class="resource-grid">
+<article class="resource" data-guide="background"><div aria-hidden="true" class="resource-icon">✓</div><h3>Background Check (Risk Status)</h3><p>Your background check usually starts automatically when you register as an adult volunteer, so <strong>you do not need to initiate it separately</strong>.</p><p>If you receive an email from <strong>Sterling</strong> or <strong>First Advantage</strong>, follow the link in that email to complete the requested information. Processing can take up to <strong>10–15 business days</strong>.</p><p>Check your Risk Status under <strong>Sports Connect → Volunteer</strong>. Youth referees do not require a background check.</p></article><article class="resource" data-guide="fingerprint"><div aria-hidden="true" class="resource-icon">▣</div><h3>Fingerprinting (Live Scan)</h3><p>Adult volunteers who need fingerprinting should download and print the <strong>Region 56 Live Scan form</strong> and bring it to a Live Scan location.</p><ol><li>Use the location listed on the form and the charge will go directly to AYSO Region 56.</li><li>If you use another Live Scan location, make sure the provider uses the <strong>AYSO information on the form</strong> so the results are sent to AYSO.</li><li>If you pay at another location, email your receipt to <a href="mailto:treasurer@ayso56.org">treasurer@ayso56.org</a> to request reimbursement.</li></ol><p>Once completed, AYSO fingerprinting does not expire.</p><a href="https://drive.google.com/file/d/1ThLyc0PCDFZoC2eG8ArT7_jYKl4GOB-A/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Region 56 Live Scan Form ↗</a></article><article class="resource" data-guide="general"><div aria-hidden="true" class="resource-icon">⌨</div><h3>Online Safety Courses</h3><p><strong>Safety courses in AYSOU:</strong></p><ul><li>AYSO Safe Haven</li><li>Concussion Awareness (CDC HEADS UP)</li><li>Sudden Cardiac Arrest (Simon’s Heart)</li></ul><p>First register for a volunteer role in Sports Connect. Select <strong>AYSOU → Training Library → View Courses</strong>, then <strong>Enroll</strong>. To resume a course, use <strong>My Training → View</strong>.</p><a href="https://docs.google.com/document/d/1niifJOhidIhx5DhHmQEdwTSWIdQlDlye/edit?usp=sharing&amp;ouid=117946816796597493460&amp;rtpof=true&amp;sd=true" rel="noopener noreferrer" target="_blank">Click for Detailed Instructions ↗</a></article><article class="resource" data-guide="safesport"><div aria-hidden="true" class="resource-icon">🛡</div><h3>SafeSport Training</h3><p><strong>SafeSport is not an AYSOU course.</strong> Use the dedicated AYSO SafeSport enrollment link to access training through the U.S. Center for SafeSport.</p><ol><li>Open the SafeSport enrollment link below.</li><li>Create a SafeSport account or sign in to your existing account.</li><li>Complete your assigned SafeSport training or annual refresher.</li><li>Make sure your <strong>name, date of birth, and email address</strong> match your AYSO volunteer record so your completion can update automatically, generally within one day.</li></ol><p>SafeSport renews annually. The initial course takes approximately 90 minutes; the next three annual refreshers take approximately 30 minutes each, followed by the full course again.</p><a href="https://safesporttrained.org/?KeyName=tsVWe36Xa6PS3b5NzOug" target="_blank" rel="noopener noreferrer">Open SafeSport Training ↗</a></article><article class="resource" data-guide="cpr" hidden><div aria-hidden="true" class="resource-icon">♥</div><h3>CPR/AED Certification</h3><p>Required for head coaches and assistant coaches beginning January 1, 2027. Renew every two years. Outside certification is accepted.</p><p>Create an account or sign in at NFHS Learn to complete the CPR/AED training. Detailed Region 56 instructions will be provided later.</p><a href="https://nfhslearn.com/" target="_blank" rel="noopener noreferrer">Open NFHS Learn ↗</a></article><article class="resource" data-guide="coach"><div aria-hidden="true" class="resource-icon">⚽</div><h3>Online coach-specific training</h3>
 <p><strong>Find courses:</strong> Sports Connect → Volunteer → AYSOU → Training Library → Coaching → View Courses. Select Enroll for your course. Course labels may vary slightly.</p>
 <ul>
 <li><strong>U5–U6:</strong> “6U Coach – Full Online Course” (or “6U Coach Online”). No required in-person session.</li>
@@ -176,7 +202,7 @@ footer{background:#0d254e}
 <p>For questions about the correct pathway, experience or division eligibility, contact <a href="mailto:rra@ayso56.org">rra@ayso56.org</a>.</p>
 <a href="https://docs.google.com/document/d/1niifJOhidIhx5DhHmQEdwTSWIdQlDlye/edit?usp=sharing&amp;ouid=117946816796597493460&amp;rtpof=true&amp;sd=true" rel="noopener noreferrer" target="_blank">Click for Detailed Instructions ↗</a></article><article class="resource" data-guide="inperson-ref"><div aria-hidden="true" class="resource-icon">▦</div><h3 id="in-person-title-ref">In-person classes</h3><p id="in-person-guide-text-ref">In AYSOU, select <strong>Training Event</strong>. Search by course or location (try Huntington Beach), choose an event on the calendar, check prerequisites, and select <strong>Enroll</strong>. For Regional Referee, choose the <strong>Companion in-person</strong> event only if you are taking the <strong>Companion online</strong> course; otherwise choose the complete in-person course.</p><a href="https://docs.google.com/document/d/1eW9DF6ioUnzB3DMXLli41rMTmGLKzCAj/edit" id="in-person-guide-link-ref" rel="noopener noreferrer" target="_blank">Click for Detailed Instructions ↗</a></article><article class="resource" data-guide="general"><div aria-hidden="true" class="resource-icon">?</div><h3>Problems or outside certificates</h3><p>If AYSOU is grayed out, register for a volunteer role first. For eligible SafeSport, Concussion Awareness, or Sudden Cardiac Arrest training completed elsewhere, upload the certificate in Sports Connect and notify Region 56 for review.</p><p><a href="mailto:coachadmin@ayso56.org">Coach Administrator ↗</a> · <a href="mailto:rra@ayso56.org">Referee Administrator ↗</a></p></article></div>
 </section>
-<section class="note"><h2>Good to know</h2><p><strong>Interested Volunteers.</strong> When you register, you are indicating your interest to volunteer. Based on background check and prior seasons behavior, AYSO decides to accept you as a volunteer.</p><p><strong>CPR/AED for coaches:</strong> Required beginning January 1, 2027. Outside certification is accepted; Region 56 is arranging an additional vendor option. Instructions for submitting CPR/AED proof are still being finalized.</p></section>
+<section class="note"><h2>Good to know</h2><p><strong>Interested Volunteers.</strong> When you register, you are indicating your interest to volunteer. Based on background check and prior seasons behavior, AYSO decides to accept you as a volunteer.</p><p id="cpr-note" hidden><strong>CPR/AED for coaches:</strong> Required beginning January 1, 2027. Outside certification is accepted; Training is available through NFHS Learn. Detailed Region 56 instructions, including certificate submission, are still being finalized.</p></section>
 </main>
 <footer><div class="wrap"><span>AYSO Region 56 · Volunteer Training Finder</span><a href="https://ayso.bluesombrero.com/Default.aspx?tabid=855225">Return to Volunteer Central</a></div></footer>
 <script>
@@ -201,6 +227,50 @@ function item(title,detail,label=''){const li=document.createElement('li');const
 function card(title,subtitle,children){const el=document.createElement('section');el.className='result-card';const header=document.createElement('div');header.className='result-card-header';const h=document.createElement('h3');h.textContent=title;header.append(h);if(subtitle){const p=document.createElement('p');p.textContent=subtitle;header.append(p)}const body=document.createElement('div');body.className='result-card-body';children(body);el.append(header,body);return el}
 function para(parent,txt,cls){const p=document.createElement('p');p.textContent=txt;if(cls)p.className=cls;parent.append(p)}
 function checklist(parent,entries){const ul=document.createElement('ul');ul.className='check-list';entries.forEach(x=>ul.append(item(x[0],x[1],x[2]||'')));parent.append(ul)}
+function layoutResourceRows(){
+ const locations={
+ background:'Sports Connect → Volunteer → Risk Status. If contacted, use the email from Sterling or First Advantage.',
+ fingerprint:'Live Scan location listed on the Region 56 form, or another Live Scan provider using the AYSO information on the form.',
+ general:'Sports Connect → Volunteer → AYSOU → Training Library → View Courses.',
+ cpr:'NFHS Learn → Create an account or sign in.',
+ safesport:'U.S. Center for SafeSport, using the dedicated AYSO enrollment link.',
+ coach:'Sports Connect → Volunteer → AYSOU → Training Library → Coaching → View Courses. Select Enroll.',
+ ref:'Sports Connect → AYSOU → Training Library → Refereeing → View Courses. Select Enroll.',
+ 'inperson-coach':'AYSOU → Training Event. Search by course or location (try Huntington Beach).',
+ 'inperson-ref':'AYSOU → Training Event. Search by course or location (try Huntington Beach).'
+ };
+ for(const row of document.querySelectorAll('#guides .resource')){
+  const kind=row.dataset.guide;
+  const noSession=kind.startsWith('inperson-') && row.querySelector('a[id^="in-person-guide-link-"]').hidden;
+  if(row.querySelector(':scope > .resource-cell')){
+   if(kind.startsWith('inperson-')){
+    row.querySelector('.resource-location-text').textContent=noSession?'Not applicable':locations[kind];
+    row.querySelector('.resource-link').hidden=noSession;
+   }
+   continue;
+  }
+  const title=row.querySelector('h3');
+  const outside=title.textContent.trim()==='Problems or outside certificates';
+  const cells=['heading','description','location','link'].map((name,i)=>{
+   const cell=document.createElement('div');cell.className='resource-cell resource-'+name;
+   if(i){const label=document.createElement('div');label.className='resource-cell-label';label.textContent=['','Description','Where to find it','Link / instructions'][i];cell.append(label);}
+   return cell;
+  });
+  for(const node of [...row.children]){
+   if(node.matches('h3,.resource-icon'))cells[0].append(node);
+   else if(node.matches('a') || (outside && node.querySelector('a')))cells[3].append(node);
+   else if(node.matches('p') && /^Find (your course|courses):/.test(node.textContent.trim())){ /* navigation is displayed in column 3 */ }
+   else cells[1].append(node);
+  }
+  const location=document.createElement('p');location.className='resource-location-text';location.textContent=outside?'Sports Connect → Volunteer; contact the appropriate Region 56 administrator.':noSession?'Not applicable':locations[kind];cells[2].append(location);
+  if(kind==='background'){
+   const a=document.createElement('a');a.href='https://ayso.bluesombrero.com/region56';a.textContent='Open Sports Connect ↗';cells[3].append(a);
+  }
+  if(noSession)cells[3].hidden=true;
+  row.classList.add('resource-row');row.replaceChildren(...cells);
+ }
+}
+
 function render(){const chosen=roles.filter(x=>x.checked).map(x=>x.value);const coach=chosen.includes('head')||chosen.includes('assistant');const ref=chosen.includes('adult-ref')||chosen.includes('youth-ref');const youth=chosen.includes('youth-ref');const adult=chosen.some(x=>x!=='youth-ref');const returning=document.querySelector('input[name="experience"]:checked').value==='returning';const coDiv=byId('coach-division').value;const reDiv=byId('ref-division').value;const coLabel=byId('coach-division').selectedOptions[0].textContent;const reLabel=byId('ref-division').selectedOptions[0].textContent;
 const coachInPerson=['10U Coach','12U Coach','Intermediate Coach','Advanced Coach'].includes(coachLevels[coDiv].at(-1));
 const refCert=refereeLevels[reDiv];
@@ -218,7 +288,8 @@ for(const kind of ['coach','ref']){
  guide.innerHTML=needed?guide.dataset.originalHtml:'There is no in-person training required for your selected volunteer role and division.';
  byId('in-person-guide-link-'+kind).hidden=!needed;
 }
-for(const guide of document.querySelectorAll('#guides [data-guide]')){const kind=guide.dataset.guide;if(kind.startsWith('inperson-'))continue;guide.hidden=(kind==='coach'&&!coach)||(kind==='ref'&&!ref)||(['safesport','background','fingerprint'].includes(kind)&&!adult);}
+byId('cpr-note').hidden=!coach;
+for(const guide of document.querySelectorAll('#guides [data-guide]')){const kind=guide.dataset.guide;if(kind.startsWith('inperson-'))continue;guide.hidden=(['coach','cpr'].includes(kind)&&!coach)||(kind==='ref'&&!ref)||(['safesport','background','fingerprint'].includes(kind)&&!adult);}
 // Display only the courses relevant to the selected division, not the entire catalog.
 const coachGuide=document.querySelector('#guides [data-guide="coach"]');
 const refereeGuide=document.querySelector('#guides [data-guide="ref"]');
@@ -245,6 +316,7 @@ if(ref){
  if(['U13','U14'].includes(reDiv))details+='<p>Intermediate Referee certification is strongly preferred for this division.</p>';
  refereeGuide.innerHTML=intro+details+'<a href="https://docs.google.com/document/d/1niifJOhidIhx5DhHmQEdwTSWIdQlDlye/edit?usp=sharing&amp;ouid=117946816796597493460&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Click for Detailed Instructions ↗</a>';
 }else refereeGuide.innerHTML=refereeGuide.dataset.fullHtml;
+layoutResourceRows();
 
 byId('coach-div-wrap').hidden=!coach;byId('ref-div-wrap').hidden=!ref;byId('youth-age-wrap').hidden=!youth;const youthAgeText=byId('youth-age').value.trim();const ageWarning=byId('youth-age-warning');const age=Number(youthAgeText);const minAge=reDiv==='U19'?20:(youthRefMinAge[reDiv]??12);const tooYoung=youth && youthAgeText!=='' && Number.isFinite(age) && age<12;const divisionIneligible=youth && youthAgeText!=='' && Number.isFinite(age) && age>=12 && age<(reDiv==='U19'?20:minAge);ageWarning.hidden=!(tooYoung||divisionIneligible);ageWarning.textContent=tooYoung?'Youth referees must be 12 years old or older.':divisionIneligible?`A youth referee must be at least ${reDiv==='U19'?20:minAge} years old to referee ${reLabel} under Region 56's two-year age-gap rule.`:'';byId('form-warning').hidden=chosen.length>0;
 const results=byId('results');results.replaceChildren();byId('print-button').disabled=chosen.length===0;if(!chosen.length)return;
@@ -265,7 +337,7 @@ for(const group of [
   if(returning)desc+=(x.index===0?' Re-register for the current season.':' Check your Sports Connect Volunteer page to confirm this is Verified.');
   return [x.title,desc];
  });
- if(coach && group.recurring){entries.push(['CPR/AED certification','Required for head and assistant coaches beginning January 1, 2027. Renew every two years. Outside certification is accepted; Region 56 vendor and certificate submission details are being finalized.']);}
+ if(coach && group.recurring){entries.push(['CPR/AED certification','Required for head and assistant coaches beginning January 1, 2027. Renew every two years. Outside certification is accepted; Training is available through NFHS Learn; detailed Region 56 instructions are being finalized.']);}
  if(coach && !group.recurring){const certs=coachLevels[coDiv];for(let i=0;i<certs.length;i++){const cert=certs[i];entries.push([cert,i===certs.length-1?`Required certification to coach ${coDiv}. ${['10U Coach','12U Coach','Intermediate Coach','Advanced Coach'].includes(cert)?'Includes an in-person training component.':'Find this course in AYSOU.'}`:'Prerequisite for the next coaching certification. If already completed and verified, you do not need to repeat it.']);}}
  if(ref && !group.recurring){const cert=refereeLevels[reDiv];entries.push([cert,`Minimum referee certification for ${reLabel}. Higher certifications are also accepted. Previously verified certification generally carries forward.`]);if(advancedAdvice.has(reDiv))entries.push(['Intermediate Referee certification is strongly preferred for U13–U14 assignments.','Additional recommendation for U13–U14 referee assignments; Regional Referee remains the minimum certification.']);}
  checklist(col,entries);columns.append(col);
